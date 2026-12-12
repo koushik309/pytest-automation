@@ -1,9 +1,12 @@
+import pytest
+
 def test_a1():
     assert 4 !=3
 
 def test_a2():
     assert 1
 
+@pytest.mark.xfail(strict=True, reason="Intentional unequal string assertion")
 def test_a3():
     assert "abc" == "abcd"
 

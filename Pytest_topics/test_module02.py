@@ -1,4 +1,7 @@
+import pytest
+
 class TestMyStuff():
+    @pytest.mark.xfail(strict=True, reason="Intentional incorrect type assertion")
     def test_type(self):
         assert type(1.3) == int
 

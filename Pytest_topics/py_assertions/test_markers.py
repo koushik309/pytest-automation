@@ -34,14 +34,12 @@ def test_strsplit():
     s1 = 'Python,Pytest,and Automation'
     assert s1.split(',') == ['Python', 'Pytest', 'and Automation']
 
-def test_strjoin():
+def test_strsplit_whitespace():
     s1 = 'Python,Pytest,and Automation'
     assert s1.split() == ['Python,Pytest','and','Automation']
-    assert s1.split(',') == ['Python','Pytest and Automation']
+    assert s1.split(',') == ['Python','Pytest','and Automation']
 
 
 def test_strjoin():
-    pass
-    s1 = 'Python,Pytest,and Automation'
-    l1 = ['Python,Pytest','and','Automation']
-    l2 = ['Python','Pytest and Automation']
+    parts = ['Python', 'Pytest', 'and Automation']
+    assert ','.join(parts) == 'Python,Pytest,and Automation'
