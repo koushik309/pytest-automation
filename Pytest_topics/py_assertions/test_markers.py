@@ -36,7 +36,7 @@ def test_strsplit():
 
 def test_strsplit_whitespace():
     s1 = 'Python,Pytest,and Automation'
-    assert s1.split() == ['Python,Pytest','and','Automation']
+    assert s1.split() == ['Python,Pytest,and','Automation']
     assert s1.split(',') == ['Python','Pytest','and Automation']
 
 
